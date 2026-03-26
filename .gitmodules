@@ -1,0 +1,6 @@
+[submodule "rsl_rl"]
+	path = rsl_rl
+	url = https://github.com/HAshIRa7/rsl_rl.git
+[submodule "mjlab"]
+	path = mjlab
+	url = https://github.com/mujocolab/mjlab.git
